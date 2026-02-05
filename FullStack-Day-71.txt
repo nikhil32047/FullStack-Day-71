@@ -1,0 +1,19 @@
+Day 71:
+============
+
+JavaScript Array Creation
+===============================
+
+a) Array Literal
+=====================
+Definition: Simplest way to create an array using square brackets []. (11 words) Example: const fruits = ["Apple", "Banana"];
+
+
+b) Array Instance
+======================
+Definition: Creating an empty array object using the new Array() syntax. (11 words) Example: const colors = new Array(); colors[0] = "Red";
+
+
+c) Array Constructor
+========================
+Definition: Initializing an array with specific values or length using the constructor. (12 words) Example: const scores = new Array(10, 20, 30);
